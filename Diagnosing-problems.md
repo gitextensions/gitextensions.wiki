@@ -4,7 +4,7 @@ What follows are general techniques. Use your judgement to determine which make 
 
 **You are responsible for reviewing the information produced by these commands** before posting them publicly.
 
-# Command log
+## Command log
 
 Press <kbd>F12</kbd> to open the Command Log window. This shows recent commands executed by Git Extensions and data such as:
 
@@ -18,14 +18,16 @@ Generally these are git commands, though other processes may be launched by Git 
 
 You can export the log to a single file and attach it to an issue.
 
-# Analyzing Log Files
+## Analyzing Log Files
 
-**Long running processes**
+### Long running processes
+
 ```bash
-$ cat log file(s) here | grep -n -P "\d{4,}ms" -A 10
+cat log file(s) here | grep -n -P "\d{4,}ms" -A 10
 ```
-```
-110:16:40:15.214	4354ms	11896	UI	0	git	rev-parse HEAD	C:\mypath
+
+```bash
+110:16:40:15.214 4354ms 11896 UI 0 git rev-parse HEAD C:\mypath
 111-   at GitCommands.Logging.CommandLog.LogProcessStart(String fileName, String arguments, String workDir)
 112-   at GitCommands.Executable.ProcessWrapper..ctor(String fileName, String arguments, String workDir, Boolean createWindow, Boolean redirectInput, Boolean redirectOutput, Encoding outputEncoding)
 113-   at GitCommands.Executable.Start(ArgumentString arguments, Boolean createWindow, Boolean redirectInput, Boolean redirectOutput, Encoding outputEncoding)
@@ -37,7 +39,8 @@ $ cat log file(s) here | grep -n -P "\d{4,}ms" -A 10
 119-   at Microsoft.VisualStudio.Threading.JoinableTaskFactory.RunAsync[T](Func`1 asyncMethod, Boolean synchronouslyBlocking, JoinableTaskCreationOptions creationOptions)
 120-   at Microsoft.VisualStudio.Threading.JoinableTaskFactory.Run[T](Func`1 asyncMethod, JoinableTaskCreationOptions creationOptions)
 ```
-# Performance problems
+
+## Performance problems
 
 Performance problems are usually analysed within the context of a specific repository.
 
@@ -47,7 +50,7 @@ When gathering this data, you may `>>` output to a file and attach it, or copy f
 
 ## Repo size statistics
 
-#### Counts of refs
+### Counts of refs
 
 ```bash
 $ git for-each-ref --format="%(refname)" refs/ | cut -d"/" -f2 | uniq -c
@@ -59,14 +62,14 @@ $ git for-each-ref --format="%(refname)" refs/ | cut -d"/" -f2 | uniq -c
 
 Where `heads` are local branches, `remotes` are remote branches, `tags` are tags and `stash` is always one.
 
-#### Counts of stashes
+### Counts of stashes
 
 ```bash
 $ git stash list | wc -l
 18
 ```
 
-#### Counts of objects
+### Counts of objects
 
 ```bash
 $ git count-objects -vH
@@ -80,14 +83,14 @@ garbage: 0
 size-garbage: 0 bytes
 ```
 
-#### Count of remotes
+### Count of remotes
 
 ```bash
 $ git remote | wc -l
 3
 ```
 
-#### Size on disk
+### Size on disk
 
 ```bash
 $ du -h -d 1 .git
@@ -101,7 +104,8 @@ $ du -h -d 1 .git
 
 ```
 
-#### Size by extension ( Suggestion for possible git LFS usage)
+### Size by extension ( Suggestion for possible git LFS usage)
+
 ```bash
 $ find . -type f -name '?*.*' -not -path "./.git*" -printf '%b.%f\0' |
   awk -F . -v RS='\0' '
@@ -109,7 +113,8 @@ $ find . -type f -name '?*.*' -not -path "./.git*" -printf '%b.%f\0' |
     END {for (e in s) printf "%15d %4d %s\n", s[e]*512, n[e], e}' |
   sort -n | numfmt --to=iec-i --suffix=B
 ```
-```
+
+```bash
              0B    6 CopyComplete
          1.0KiB    1 conf
          1.0KiB    1 cur
@@ -134,6 +139,6 @@ $ find . -type f -name '?*.*' -not -path "./.git*" -printf '%b.%f\0' |
 
 ```
 
-# Identifying application performance issues
+## Identifying application performance issues
 
 [Recording performance traces with PerfView](https://github.com/dotnet/roslyn/wiki/Recording-performance-traces-with-PerfView)

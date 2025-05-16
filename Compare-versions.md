@@ -1,7 +1,7 @@
 The work has been split into two streams:
 
- * version 3.x
- * version 2.5x
+* version 3.x
+* version 2.5x
 
 ## Version 3.x
 
@@ -21,7 +21,7 @@ Version 3 introduces significant changes. The majority of project development is
 
 ### Known issues
 
-- Version 3 will perform a one-time, one-way upgrade on your settings file. Running version 2.x after this upgrade will see some loss of settings.
+* Version 3 will perform a one-time, one-way upgrade on your settings file. Running version 2.x after this upgrade will see some loss of settings.
 
 ## Version 2.5x
 

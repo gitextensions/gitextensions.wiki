@@ -1,4 +1,4 @@
-# Open the current repository in VS Code
+## Open the current repository in VS Code
 
 | Setting | Value |
 | ----    | ----  |
@@ -9,7 +9,7 @@
 | Arguments | `/c "code ."` |
 | On event | ShowInUserMenuBar |
 
-# Remove all merged branches
+## Remove all merged branches
 
 | Setting | Value |
 | ----    | ----  |

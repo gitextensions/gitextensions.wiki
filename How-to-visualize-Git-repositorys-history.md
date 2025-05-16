@@ -1,5 +1,3 @@
-# Generating Gource Video
-
 ## Requirements
 
 - [Chocolatey](https://docs.chocolatey.org/): To install  <https://chocolatey.org/install>

@@ -13,10 +13,9 @@ The vs-threading library, approach and analyzers make it substantially more diff
 
 * Repository: [Microsoft/vs-threading](https://github.com/Microsoft/vs-threading)
 * Developers should be aware of the [Three Threading Rules](https://github.com/Microsoft/vs-threading/blob/master/doc/threading_rules.md)
-* Several analyzers are included to help identify problems early in the development process: https://github.com/Microsoft/vs-threading/blob/master/doc/analyzers/index.md
+* Several analyzers are included to help identify problems early in the development process: <https://github.com/Microsoft/vs-threading/blob/master/doc/analyzers/index.md>
 
-
-Please start with reading the following: **https://github.com/Microsoft/vs-threading/blob/master/doc/cookbook_vs.md**
+Please start with reading the following: **<https://github.com/Microsoft/vs-threading/blob/master/doc/cookbook_vs.md>**
 
 - - -
 
@@ -24,8 +23,9 @@ Please start with reading the following: **https://github.com/Microsoft/vs-threa
 
 **A:** When you call an asynchronous method, the part of the method up to the first `await` always runs synchronously. To avoid this behavior, `Task.Run` can be used to force the operation to start on a different thread (or be queued). Since you can't synchronously block on it later (per the 3rd rule) - you instead switch to using `Run` or `RunAsync` to start asynchronous operations (or in one of its callers), and then you can `await`/`Join` on that later.
 `JoinableTaskFactory.RunAsync` behaves like other asynchronous methods, and doesn't yield prior to an explicit `await`. By calling `SwitchTo`, you do two things here:
-  * you guarantee that the code afterwards is executing on the thread pool
-  * If the code was already on the thread pool, you force the operation to yield and not continue synchronously
+
+* you guarantee that the code afterwards is executing on the thread pool
+* If the code was already on the thread pool, you force the operation to yield and not continue synchronously
 
 When switching from `Task.Run` to `JoinableTaskFactory.Run` (or `RunAsync`), the `SwitchTo` call is required to preserve semantics. If you don't need to force the code to execute as a separate operation, `SwitchTo` without the extra argument is more efficient.
 
@@ -39,7 +39,8 @@ When switching from `Task.Run` to `JoinableTaskFactory.Run` (or `RunAsync`), the
 
 **Q:** Is it ok to use `ConfigureAwait` with `JoinableTaskFactory`?
 E.g.:
-```
+
+```c#
 ThreadHelper.JoinableTaskFactory.RunAsync(async () =>
 {
     var result = await DoWorkAsync().ConfigureAwait(false);
@@ -47,10 +48,11 @@ ThreadHelper.JoinableTaskFactory.RunAsync(async () =>
 });
 ```
 
-**A:** We don't tend to need or use `ConfigureAwait(false)` when using JTF. 
-If you do want to be on a background thread, this doesn't guarantee it since if the `Task` you're awaiting is already done, no yield will occur. 
+**A:** We don't tend to need or use `ConfigureAwait(false)` when using JTF.
+If you do want to be on a background thread, this doesn't guarantee it since if the `Task` you're awaiting is already done, no yield will occur.
 If you really want to be on a background thread, `await TaskScheduler.Default;` does the trick, as you know.
 In a nutshell:
+
 * Use `ConfigureAwait(false)` before switching to a background thread and when staying on a background thread
 * Do not use `ConfigureAwait` before switching to the main thread or when staying on the main thread
 

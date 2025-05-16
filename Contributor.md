@@ -4,7 +4,7 @@ Contributions to the project are handled separately for new features and bug fix
 
 ### Contributor Agreement
 
-Please agree to [CONTRIBUTING.md](https://github.com/gitextensions/gitextensions/blob/master/CONTRIBUTING.md) first, submit separate PR to sign [contributors.txt](https://github.com/gitextensions/gitextensions/blob/master/contributors.txt).
+Please agree to [CONTRIBUTING.md](https://github.com/gitextensions/gitextensions/blob/master/src/app/CONTRIBUTING.md) first, submit separate PR to sign [contributors.txt](https://github.com/gitextensions/gitextensions/blob/master/src/app/contributors.txt).
 
 ### New Features
 
