@@ -46,5 +46,5 @@
 ## Advanced Topics
 
 * [Git Encoding](https://github.com/gitextensions/gitextensions/wiki/Git-Encoding)
-* [Theming](https://github.com/gitextensions/gitextensions/wiki/Dark-Theme)
+* [Dark mode](https://github.com/gitextensions/gitextensions/wiki/Dark-Mode)
 * [RevisionGraph in details](https://github.com/gitextensions/gitextensions/wiki/Revision-Graph)

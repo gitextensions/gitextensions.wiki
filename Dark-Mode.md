@@ -1,10 +1,13 @@
 ## General
 
-GitExtensions master development (to be released as 5.3 or 6.0) uses experimental dark mode theming in .NET9 WinForms.
-The theming is not generic, just light/dark mode.
+GitExtensions master development (planned to be released as 5.3 or 6.0) uses experimental dark mode theming in .NET9 WinForms.
+The theming is not generic, just light/dark mode variants.
 The system colors are set by .NET but the application colors can to some extent be adjusted too.
 
-This Wiki page lists the current status (and possibly what can be done to address them). It is not intended as a place for questions and answers (see PRs/issues for that). Please edit this page to match the status in the latest development branch related to this. If there are obvious shortcomings when the feature is released, this should be documented in the official documentation.
+This Wiki page lists the current status (and possibly what can be done to address them).
+It is not intended as a place for questions and answers (PRs and issues for that).
+Please edit this page to match the status in the latest development branch related to this.
+If there are obvious shortcomings when the feature is released, this should be documented in the official documentation.
 
 ### Built-in themes
 
@@ -15,7 +18,8 @@ Git Extensions includes the following themes by default:
 - dark: Windows dark mode
 - dark+: Windows dark mode with darker panel backgrounds (the Windows default is lighter gray)
 
-Application colors and styles can only be properly adjusted once at startup. Color settings page notifies the user about it when color scheme changes.
+Application colors and styles can only be properly adjusted once at startup.
+Color settings page notifies the user about it when color scheme changes.
 
 ### Console emulation
 
@@ -28,12 +32,14 @@ All screenshots may not be completely matched to the latest version.
 ### Application colors
 
 Icons and colors set in the app may require further tweaking.
+Some are set in the theme, other are adjusted (by code) from the default colors/icons.
 
 ### Other
 
 Most issues are described in <https://github.com/gitextensions/gitextensions/pull/12111>
 
-Dark mode is experimental in WinForms for .NET9, Microsoft will likely improve the implementation in .NET10. Relevant issues are listed at the descriptions.
+Dark mode is experimental in WinForms for .NET9, Microsoft will likely improve the implementation in .NET10.
+Relevant issues are listed at the descriptions.
 [Microsoft winforms](https://github.com/dotnet/winforms/labels/area-DarkMode) lists identified issues and PRs for .NET10.
 
 #### Categories unreadable
@@ -54,7 +60,7 @@ Disabled button text is black on dark gray and hard to read.
 
 ![disabled browse](images/disabledbrowse.png)
 
-Also related to <https://github.com/dotnet/winforms/issues/11950>
+Related to <https://github.com/dotnet/winforms/issues/11950>
 
 #### Light tooltips
 
@@ -64,7 +70,7 @@ Also related to <https://github.com/dotnet/winforms/issues/11950>
 
 #### Bright disabled textboxes
 
-White background for unreadable textboxes, ok for single line but not for commit textbox
+White background for unreadable textboxes, maybe ok for single line but not for commit textbox.
 
 ![image](https://user-images.githubusercontent.com/6248932/69000255-009f9e00-08cd-11ea-865f-844ee376c601.png)
 
@@ -96,6 +102,7 @@ ConEmu cannot be themed currently.
 
 Where possible Git Extensions have applied workarounds for known limitations in .NET9
 <https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ThemeFix.cs>
+These workarounds may not be required in .NET10.
 
 - Buttons rendered as _Flat_ instead of standard. <https://github.com/dotnet/winforms/issues/11949>
 - Link colors adjusted
@@ -104,25 +111,25 @@ Where possible Git Extensions have applied workarounds for known limitations in 
 - Some borders of textboxes fixed
 - ToolStrip are explicitly set to use `ToolStripRenderMode.Professional` (Related to <https://github.com/dotnet/winforms/issues/12909>?)
 
-## Dark theme compatibility guidelines
+## Dark mode compatibility guidelines
 
 1. If possible use system colors and icons that can be used in both light and dark mode.
-1. Adapt colors dynamically as described below.
-1. Use Application.IsDarkModeEnabled to set dark mode specific handling for colors (could be special dark icons too).
-1. Add new AppColors to customize behavior in themes.
+1. Adapt colors dynamically as described below, both for colors and icons.
+1. Use Application.IsDarkModeEnabled to set dark mode specific handling for colors. There are currently no dark mode icons.
+1. Add new theme AppColors to customize behavior in themes.
 
 ### Adapting bitmaps
 
 Application icons should be viewable in both light and dark mode.
-Bitmaps with significant grayscale share may need to be adjusted for dark theme, use [AdaptLightness()](https://github.com/gitextensions/gitextensions/blob/master/src/app/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L156) helper method.
+Bitmaps with significant gray scale share may need to be adjusted for dark mode, use [AdaptLightness()](https://github.com/gitextensions/gitextensions/blob/master/src/app/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L156) helper method.
 
 Note that adaptation is required in every use, so the icon lists for scripts will use the default rendering.
 
 ### Adapting individual colors
 
-Whenever new code uses .NET classes `SystemColors`, `SystemBrushes` or `SystemPens`, it is dark-theme-compatible. Other colors can be dynamically adjusted to dark theme by using [AdaptTextColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L148), [AdaptBackColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L158), [SetForeColorForBackColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L45) helper methods.
+Whenever new code uses .NET classes `SystemColors`, `SystemBrushes` or `SystemPens`, it is dark-mode-compatible. Other colors can be dynamically adjusted to dark mode by using [AdaptTextColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L148), [AdaptBackColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L158), [SetForeColorForBackColor()](https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ColorHelper.cs#L45) helper methods.
 
-In some situations, the colors need to be tuned for dark mode explicitly. These colors cannotbe static.
+In some situations, the colors need to be tuned for dark mode explicitly. These colors cannot be static.
 
 ## Implementation details
 
