@@ -29,8 +29,8 @@
 | Git Extensions version  | Build tools  | .NET |
 |-------------------------------|-------------------------------------|--|
 | Current dev branch       | Visual Studio 2022 (v17.8+), C# 13 featureset | [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) |
-| Version 5.0- ([release/5.0](https://github.com/gitextensions/gitextensions/tree/release/5.0))       | Visual Studio 2022 (v17.8+), C# 12 featureset | [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) |
-| Version 4.0- ([release/4.0](https://github.com/gitextensions/gitextensions/tree/release/4.0))       | Visual Studio 2022 (v17.2+), C# 10 featureset | [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) |
+| Version 5.0- ([release/5.0](https://github.com/gitextensions/gitextensions/tree/release/5.0))    | Visual Studio 2022 (v17.8+), C# 12 featureset | [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) |
+| Version 4.0- ([release/4.0](https://github.com/gitextensions/gitextensions/tree/release/4.0))    | Visual Studio 2022 (v17.2+), C# 10 featureset | [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) |
 | Version 3.5- ([release/3.x](https://github.com/gitextensions/gitextensions/tree/release/3.5))    | Visual Studio 2019 (v16.8+), C# 9 featureset | .NET 4.7.2 Targeting Pack |
 | Version 2.5x ([release/2.5x](https://github.com/gitextensions/gitextensions/tree/release/2.51))  | Visual Studio 2015/2017 | .NET 4.7.2 Targeting Pack |
 
@@ -70,7 +70,7 @@ Start "Test Explorer" to run the NUnit tests. <kbd>Ctrl+R, A</kbd> to run all te
 
 #### Update English translations
 
-* [Learn how we deal with translations](https://github.com/gitextensions/gitextensions/wiki/Translations).
+* [Learn how we deal with translations](Translations).
 From command line run one of the following commands.
   * `dotnet build /p:RunTranslationApp=true` to update English translations if you have changed those.
 
@@ -114,7 +114,7 @@ Install VS Extension "NUnit3 Test Adapter" to run the NUnit tests. <kbd>Ctrl+R, 
 
 #### Update English translations
 
-* [Learn how we deal with translations](https://github.com/gitextensions/gitextensions/wiki/Translations).
+* [Learn how we deal with translations](Translations).
 From command line run one of the following commands.
   * `build.cmd -loc` to update English translations if you have changed those.
 
@@ -154,7 +154,7 @@ Install VS Extension "NUnit3 Test Adapter" to run the NUnit tests. Ctrl+R, A to 
 This stream contains the last cross-platform version running both on Windows (MS .NET Framework) and on Linux/Mac (Mono).<br />
 The code is in maintenance mode with no significant active development planned. Only certain bug fixes are currently ported across, however there may be consideration given for certain features to be ported across from the v3.x stream.
 
-For more details please refer to [versions comparison](https://github.com/gitextensions/gitextensions/wiki/Compare-versions).
+For more details please refer to [versions comparison](Compare-versions).
 
 ```xml
 <table>
@@ -178,7 +178,7 @@ For more details please refer to [versions comparison](https://github.com/gitext
       MS .NET Framework 4.6.1+
     </td>
     <td>
-      <a href="https://github.com/gitextensions/gitextensions/wiki/How-To:-run-Git-Extensions-on-Linux">Linux / Mac (possible)</a><br />
+      <a href="Run-Git-Extensions-on-Linux">Linux / Mac (possible)</a><br />
       <a href="http://www.mono-project.com/download/">Mono 5.0+ (Recommended 5.14.0 or later)</a>
     </td>
   </tr>
@@ -217,4 +217,4 @@ For more details please refer to [versions comparison](https://github.com/gitext
 
 Use the mechanics built-in to IDE of your choice.
 
-See [Git Extensions on Linux](How-To%3A-run-Git-Extensions-on-Linux) for more information.
+See [Git Extensions on Linux](Run-Git-Extensions-on-Linux) for more information.

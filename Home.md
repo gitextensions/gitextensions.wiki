@@ -46,8 +46,8 @@ All you care the change is done and delivered.
 If you wish to help maintain the documentation, then please see the following links for further information.
 
 * [Overview](GitExtensionsDoc-overview): an overview of how the repository is organised and documentation is created.
-* [Current Release](How-To%3A-update-documentation-for-the-current-release): how to update the documentation for the currently released version of Git Extensions.
-* [Future Release](How-To%3A-update-documentation-for-the-next-release): how to update the documentation for future versions of Git Extensions. This is for the developers of Git Extensions who are adding new features or bug fixes that will be released at some future date
+* [Current Release](Update-documentation-for-the-current-release): how to update the documentation for the currently released version of Git Extensions.
+* [Future Release](Update-documentation-for-the-next-release): how to update the documentation for future versions of Git Extensions. This is for the developers of Git Extensions who are adding new features or bug fixes that will be released at some future date
 
 ## How to create the installer
 
@@ -55,11 +55,11 @@ If you wish to help maintain the documentation, then please see the following li
 
 ## Other pages
 
-* [Build Instructions](How-To%3A-build-instructions)
+* [Build Instructions](Build-instructions)
 * [TODO](TODO)
 * [Git Encoding](Git-Encoding)
 * [Translation Status](https://www.transifex.com/projects/p/git-extensions/)
-* [Git Extensions on Linux](How-To%3A-run-Git-Extensions-on-Linux)
-* [Issue Diagnostics](https://github.com/gitextensions/gitextensions/wiki/Diagnosing-problems)
+* [Git Extensions on Linux](Run-Git-Extensions-on-Linux)
+* [Issue Diagnostics](Diagnosing-problems)
 
 * [Spelling](./Spelling)

@@ -61,7 +61,7 @@ see [Build Instructions](Build-Instructions) with Mono
 
 ### How to build and test in Mono
 Mono 4.4.0 or later is required, because it uses C# 4.6.1 compiler by default.
-Refer to [Git Extensions on Linux](https://github.com/gitextensions/gitextensions/wiki/Git-Extensions-on-Linux-Mono) for details on how to build and debug on Linux.
+Refer to [Git Extensions on Linux](Git-Extensions-on-Linux-Mono) for details on how to build and debug on Linux.
 
 ### Images and Linux compatibility
 Not all image formats are supported on Mono. PNG images with a color depth of 48 bpp will cause compiler errors. If you run into this problem you should convert all PNG images to 8 bpp.

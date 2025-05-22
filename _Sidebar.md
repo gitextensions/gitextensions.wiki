@@ -2,49 +2,49 @@
 ## Code of Conduct
 
 * [Global](https://github.com/gitextensions/gitextensions/blob/master/CODE_OF_CONDUCT.md)
-* [Maintainer conduct](https://github.com/gitextensions/gitextensions/wiki/Maintainer-conduct)
-* [Contributor conduct](https://github.com/gitextensions/gitextensions/wiki/Contributor)
+* [Maintainer conduct](Maintainer-conduct)
+* [Contributor conduct](Contributor)
 
 ## General Info
 
-* [Compare versions](https://github.com/gitextensions/gitextensions/wiki/Compare-versions)
-* [Canary/CI build](https://github.com/gitextensions/gitextensions/wiki/Canary-Builds)
-* [Application Dependencies](https://github.com/gitextensions/gitextensions/wiki/Application-Dependencies)
-* [Documentation](https://github.com/gitextensions/gitextensions/wiki/GitExtensionsDoc-overview)
+* [Compare versions](Compare-versions)
+* [Canary/CI build](Canary-Builds)
+* [Application Dependencies](Application-Dependencies)
+* [Documentation](GitExtensionsDoc-overview)
 
 ## Coding Guidelines
 
-* [Async guidelines](https://github.com/gitextensions/gitextensions/wiki/Async-guidelines)
-* [Coding Style](https://github.com/gitextensions/gitextensions/wiki/Coding-Style)
-* [Coding Patterns](https://github.com/gitextensions/gitextensions/wiki/Coding-Patterns)
-* [UI design](https://github.com/gitextensions/gitextensions/wiki/UI-design)
-* [UserControl reuse](https://github.com/gitextensions/gitextensions/wiki/Reuse-UserControls)
+* [Async guidelines](Async-guidelines)
+* [Coding Style](Coding-Style)
+* [Coding Patterns](Coding-Patterns)
+* [UI design](UI-design)
+* [UserControl reuse](Reuse-UserControls)
 
 ## How-Tos
 
-* [Solution build instructions](https://github.com/gitextensions/gitextensions/wiki/Build-instructions)
-* [Troubleshooting problems](https://github.com/gitextensions/gitextensions/wiki/Diagnosing-problems)
-* [.NET Desktop Runtime](https://github.com/gitextensions/gitextensions/wiki/.NET-Desktop-Runtime)
-* [Update documentation](https://github.com/gitextensions/gitextensions/wiki/Update-documentation-for-the-current-release)
-* [Useful scripts](https://github.com/gitextensions/gitextensions/wiki/Useful-scripts)
-* [Run on Linux](https://github.com/gitextensions/gitextensions/wiki/Run-Git-Extensions-on-Linux)
-* [Fix GitCredentialWinStore missing](https://github.com/gitextensions/gitextensions/wiki/Fix-GitCredentialWinStore-missing)
-* [Create NetSpell dictionary](https://github.com/gitextensions/gitextensions/wiki/Spelling)
-* [Useful git operations](https://github.com/gitextensions/gitextensions/wiki/Squash-and-Rebase-your-changes)
-* [How to visualize Git repository's history](https://github.com/gitextensions/gitextensions/wiki/How-to-visualize-Git-repository's-history)
+* [Solution build instructions](Build-instructions)
+* [Troubleshooting problems](Diagnosing-problems)
+* [.NET Desktop Runtime](.NET-Desktop-Runtime)
+* [Update documentation](Update-documentation-for-the-current-release)
+* [Useful scripts](Useful-scripts)
+* [Run on Linux](Run-Git-Extensions-on-Linux)
+* [Fix GitCredentialWinStore missing](Fix-GitCredentialWinStore-missing)
+* [Create NetSpell dictionary](Spelling)
+* [Useful git operations](Squash-and-Rebase-your-changes)
+* [How to visualize Git repository's history](How-to-visualize-Git-repository's-history)
 
 ***
 
 ## Release Preparation
 
-* [Prepare a release](https://github.com/gitextensions/gitextensions/wiki/Prepare-a-release)
-* [Update documentation](https://github.com/gitextensions/gitextensions/wiki/Update-documentation-for-the-next-release)
-* [Translations](https://github.com/gitextensions/gitextensions/wiki/Translations)
+* [Prepare a release](Prepare-a-release)
+* [Update documentation](Update-documentation-for-the-next-release)
+* [Translations](Translations)
 
 ***
 
 ## Advanced Topics
 
-* [Git Encoding](https://github.com/gitextensions/gitextensions/wiki/Git-Encoding)
-* [Dark mode](https://github.com/gitextensions/gitextensions/wiki/Dark-Mode)
-* [RevisionGraph in details](https://github.com/gitextensions/gitextensions/wiki/Revision-Graph)
+* [Git Encoding](Git-Encoding)
+* [Theming](Dark-Mode)
+* [RevisionGraph in details](Revision-Graph)
