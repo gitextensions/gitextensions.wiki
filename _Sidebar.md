@@ -46,5 +46,5 @@
 ## Advanced Topics
 
 * [Git Encoding](Git-Encoding)
-* [Theming](Dark-Mode)
+* [Dark Mode](Dark-Mode)
 * [RevisionGraph in details](Revision-Graph)
