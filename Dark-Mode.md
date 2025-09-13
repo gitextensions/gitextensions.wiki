@@ -41,6 +41,7 @@ Most issues are described in <https://github.com/gitextensions/gitextensions/pul
 Dark mode is experimental in WinForms for .NET9, Microsoft will likely improve the implementation in .NET10.
 Relevant issues are listed at the descriptions.
 [Microsoft winforms](https://github.com/dotnet/winforms/labels/area-DarkMode) lists identified issues and PRs for .NET10.
+Some preliminary screenshots for .NET10 where improvements are done (GitExtensions with .NET10 is planned for beginning of 2026).
 
 #### Categories unreadable
 
@@ -62,6 +63,10 @@ Disabled button text is black on dark gray and hard to read.
 
 Related to <https://github.com/dotnet/winforms/issues/11950>
 
+Improvement with .NET10
+
+![disabled button](images/disabledbutton.png)
+
 #### Light tooltips
 
 ![tooltip](images/tooltip.png)
@@ -70,11 +75,15 @@ Related to <https://github.com/dotnet/winforms/issues/11950>
 
 #### Bright disabled textboxes
 
-White background for unreadable textboxes, maybe ok for single line but not for commit textbox.
+White background for disabled textboxes, maybe ok for single line but not for commit textbox.
 
 ![image](https://user-images.githubusercontent.com/6248932/69000255-009f9e00-08cd-11ea-865f-844ee376c601.png)
 
 <https://github.com/dotnet/winforms/issues/11894>
+
+Improved in .NET10
+
+![disabled text](images/disabled-text-net10.png)
 
 #### Bright checkboxes
 
@@ -104,11 +113,11 @@ Where possible Git Extensions have applied workarounds for known limitations in 
 <https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ThemeFix.cs>
 These workarounds may not be required in .NET10.
 
-- Buttons rendered as _Flat_ instead of standard. <https://github.com/dotnet/winforms/issues/11949>
+- Buttons rendered as _Flat_ instead of standard. <https://github.com/dotnet/winforms/issues/11949> (this may be changed with .NET10)
 - Link colors adjusted
 - Tab page headers updated
 - Column headers in GridView forced updated
-- Some borders of textboxes fixed
+- Some borders of textboxes fixed (this may be changed with .NET10)
 - ToolStrip are explicitly set to use `ToolStripRenderMode.Professional` (Related to <https://github.com/dotnet/winforms/issues/12909>?)
 
 ## Dark mode compatibility guidelines
