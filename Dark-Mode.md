@@ -1,6 +1,6 @@
 ## General
 
-GitExtensions master development (planned to be released as 5.3 or 6.0) uses experimental dark mode theming in .NET9 WinForms.
+GitExtensions 6 uses experimental dark mode theming in .NET9 WinForms.
 The theming is not generic, just light/dark mode variants.
 The system colors are set by .NET but the application colors can to some extent be adjusted too.
 
@@ -11,7 +11,7 @@ If there are obvious shortcomings when the feature is released, this should be d
 
 ### Built-in themes
 
-Git Extensions includes the following themes by default:
+Git Extensions 6 includes the following themes by default:
 
 - default: Windows light mode
 - light+: default light theme with slightly darker panel background (the default is white backgrounds)
@@ -38,7 +38,7 @@ Some are set in the theme, other are adjusted (by code) from the default colors/
 
 Most issues are described in <https://github.com/gitextensions/gitextensions/pull/12111>
 
-Dark mode is experimental in WinForms for .NET9, Microsoft will likely improve the implementation in .NET10.
+Dark mode is experimental in WinForms for .NET9, Microsoft will improve the implementation in .NET10.
 Relevant issues are listed at the descriptions.
 [Microsoft winforms](https://github.com/dotnet/winforms/labels/area-DarkMode) lists identified issues and PRs for .NET10.
 Some preliminary screenshots for .NET10 where improvements are done (GitExtensions with .NET10 is planned for beginning of 2026).
@@ -65,7 +65,7 @@ Related to <https://github.com/dotnet/winforms/issues/11950>
 
 Improvement with .NET10
 
-![disabled button](images/disabledbutton.png)
+![disabled button](images/disabledbutton-net10.png)
 
 #### Light tooltips
 
