@@ -25,6 +25,16 @@ Color settings page notifies the user about it when color scheme changes.
 
 The console style is set separately in _Appearance/Console style_.
 
+## Migration
+
+In GitExtensions 6.0.2 you will have to manually migrate themes,
+you may get a popup. Dismiss the popup to use the default theme.
+
+The color ".Graph" in a theme file will have be manually migrated
+(for instance in themes migrated from GE 3.x).
+Edit the theme file referenced in the popup or select another theme in
+`Settings - Appearance - Colors`.
+
 ## Known Issues
 
 All screenshots may not be completely matched to the latest version.
@@ -111,13 +121,12 @@ ConEmu cannot be themed currently.
 
 Where possible Git Extensions have applied workarounds for known limitations in .NET9
 <https://github.com/gitextensions/gitextensions/blob/master/src/app/GitExtUtils/GitUI/Theming/ThemeFix.cs>
-These workarounds may not be required in .NET10.
 
-- Buttons rendered as _Flat_ instead of standard. <https://github.com/dotnet/winforms/issues/11949> (this may be changed with .NET10)
+- Buttons rendered as _Flat_ instead of standard. <https://github.com/dotnet/winforms/issues/11949> 
 - Link colors adjusted
 - Tab page headers updated
 - Column headers in GridView forced updated
-- Some borders of textboxes fixed (this may be changed with .NET10)
+- Some borders of textboxes fixed
 - ToolStrip are explicitly set to use `ToolStripRenderMode.Professional` (Related to <https://github.com/dotnet/winforms/issues/12909>?)
 
 ## Dark mode compatibility guidelines
