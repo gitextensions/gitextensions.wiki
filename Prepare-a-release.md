@@ -10,8 +10,7 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 3. Create milestone for new version
 4. Assign bugs (especially all regressions), features to that milestone
 5. Update 3rd party tools (PuTTY remains - to be removed)
-6. Update copyright year if needed
-7. Fix all issues in milestone or move them to milestone 'Next version' if necessary
+6. Fix all issues in milestone or move them to milestone 'Next version' if necessary
 
 ## Preparing to release
 
@@ -22,7 +21,10 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 
 ## Release RC (after couple of weeks from step 2)
 
-1. Create branch `release/3.x` in GitExtensionsDoc
+1. Build GE branch `master` with version equal or compatible to RC (for GE Extensibility used by Plugin Manager)
+1. Bump version of Plugin Manager, build it and create a pre-release
+1. Merge `master` into `release/x.y`
+1. Create branch `release/x.y` in GitExtensionsDoc
 1. To pull latest translations from Transifex website run the following:
 
     ```bash
@@ -32,28 +34,28 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 1. Do a high level review of the updated translations
 1. Review changes in `Setup\Product.wxs`
 1. Create documentation version on [Read the Docs](https://readthedocs.org/projects/git-extensions-documentation/) site. See [wiki](Update-documentation-for-the-next-release#manage-readthedocs)
-1. Commit and tag it as annotated tag `v3.x.0-RC[number]`
 1. Update `src/app/GitUI/Resources/ChangeLog.md` with the local file generated using
 
     ```bash
     cd <project root>\setup\installer && .\Prepare-Release.ps1 -milestone <number>
     ```
 
+1. Update copyright year if needed
+1. Commit and push the release branch
 1. Check the installer
 1. Set `ARTIFACT_SIGNING_ENABLED` to `true` at <https://ci.appveyor.com/project/gitextensions/gitextensions/settings/environment>
 1. Rebuild the commit
 1. Set `ARTIFACT_SIGNING_ENABLED` back to `false`
 1. Approve the signing request on <https://app.signpath.io/Web/7c19b2cf-90f7-4d15-9b12-1b615f7c18c4/Home/Dashboard>
 1. Download the signed archive (The name of the Zip does not change.)
-1. Create a pre-release and upload the signed binaries (using the annotated tag created above)
+1. Create a pre-release and upload the signed binaries (and let GH create a tag vx.y.z)
 1. Give users the release candidate to test it
 
 ## Release final version
 
 1. Update version date in `src/app/GitUI/Resources/ChangeLog.md` and port it to master branch
-2. Commit and tag it as annotated tag `v3.x.0`
-3. Upload it with changelog to GitHub releases
-4. Update the 'latest' branch for GitExtensionsDoc to point to the release documentation. See [wiki](Update-documentation-for-the-next-release#manage-readthedocs)
-5. If after week no critical error reported update version and link in `configdata` branch for autoupdater
-6. Update `README.md` on master branch
+1. Declare the pre-release as latest release on GH
+1. Update the 'latest' branch for GitExtensionsDoc to point to the release documentation. See [wiki](Update-documentation-for-the-next-release#manage-readthedocs)
+1. If after week no critical error reported update version and link in `configdata` branch for autoupdater
+1. Update `README.md` on master branch
    * version number in section `Downloads`
