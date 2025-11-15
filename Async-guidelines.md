@@ -19,6 +19,15 @@ Please start with reading the following: **<https://github.com/Microsoft/vs-thre
 
 - - -
 
+In GE, all detached tasks shall be run by either `InvokeAndForget` or `FileAndForget` of `ThreadHelper` / `TaskManager` (as an exception-safe one-stop shop without .NET killing the app on unhandled task exceptions).<br/>
+As the first action, `InvokeAndForget` switches _to_ and `FileAndForget` switches _from_ the UI thread. (There is no need for `ConfigureAwait`.)
+
+For awaited execution, `Control.Invoke` or `Task.Run` is to be used, respectively.
+
+Sometimes, it is necessary to await the completion / cancellation of all started detached tasks by calling `JoinPendingOperations[Async]` of `ThreadHelper` / `TaskManager`.
+
+- - -
+
 **Q:** When to use `SwitchTo(alwaysYield: true)`? Is there a general rule saying when it should be used?
 
 **A:** When you call an asynchronous method, the part of the method up to the first `await` always runs synchronously. To avoid this behavior, `Task.Run` can be used to force the operation to start on a different thread (or be queued). Since you can't synchronously block on it later (per the 3rd rule) - you instead switch to using `Run` or `RunAsync` to start asynchronous operations (or in one of its callers), and then you can `await`/`Join` on that later.
