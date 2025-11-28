@@ -17,7 +17,7 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 1. Freeze `master` branch for all PR's that add/change localized strings - that means do not accept any PRs that modify strings.
 2. Bump up the version in the master branch
 3. Create branch `release/3.x` in GitExtensions
-4. Announce on [Transifex](https://www.transifex.com/git-extensions/git-extensions/announcements/) that new version is ready to ship in two(?) weeks. Remind that only the language in which the "User Interface (master)" translated 95% or more will be added in the installer.
+4. Announce on [Transifex](https://app.transifex.com/git-extensions/git-extensions/) that new version is ready to ship in two(?) weeks. Remind that only the language in which the "User Interface (master)" translated 95% or more will be added in the installer.
 
 ## Release RC (after couple of weeks from step 2)
 
