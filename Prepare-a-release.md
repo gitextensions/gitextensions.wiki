@@ -6,23 +6,39 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 ## Working on version
 
 1. Work on the new version takes place in the `master` branch
-2. Merge all PR that ready for new version
-3. Create milestone for new version
-4. Assign bugs (especially all regressions), features to that milestone
-5. Update 3rd party tools (PuTTY remains - to be removed)
-6. Fix all issues in milestone or move them to milestone 'Next version' if necessary
+1. Merge all PR that ready for new version
+1. Create milestone for new version
+1. Assign bugs (especially all regressions), features to that milestone
+1. Update 3rd party tools (PuTTY remains - to be removed)
+1. Fix all issues in milestone or move them to milestone 'Next version' if necessary
 
 ## Preparing to release
 
 1. Freeze `master` branch for all PR's that add/change localized strings - that means do not accept any PRs that modify strings.
-2. Bump up the version in the master branch
-3. Create branch `release/3.x` in GitExtensions
-4. Announce on [Transifex](https://app.transifex.com/git-extensions/git-extensions/) that new version is ready to ship in two(?) weeks. Remind that only the language in which the "User Interface (master)" translated 95% or more will be added in the installer.
+1. Bump up the version in the master branch
+1. Create branch `release/7.x` in GitExtensions
+1. Announce on [Transifex](https://app.transifex.com/git-extensions/git-extensions/) that new version is ready to ship in two(?) weeks. Remind that only the language in which the "User Interface (master)" translated 95% or more will be added in the installer.
+
+## Prepare GitExtensions.Extensibility
+
+1. Update [GitExtensions.Extensibility](https://github.com/gitextensions/gitextensions.extensibility)
+repo with new versions, according to semver rules.
+This can be done before GE is released.
+1. Update [Plugin Manager](https://github.com/gitextensions/gitextensions.pluginmanager)
+repo, possibly also .net changes needed. The latest release in GitHub is included in
+the Git Extensions packages.
+1. Update [Plugin template](https://github.com/gitextensions/gitextensions.plugintemplate)
+repo.
+Note that the plugin is not currently not visible in the UI so a real plugin like
+[Gerrit](https://github.com/gitextensions/GitExtensions.GerritPlugin)
+may be used to verify functionality.
+A plugin can use `GitExtensionsReferenceSource`: `AppVeyor` before GE is released,
+should switch back to `GitHub` when GE is released.
 
 ## Release RC (after couple of weeks from step 2)
 
-1. Build GE branch `master` with version equal or compatible to RC (for GE Extensibility used by Plugin Manager)
-1. Bump version of Plugin Manager, build it and create a pre-release
+1. Build GE branch `master` with version equal or compatible to RC
+1. Verify that Plugin Manager is released (see above).
 1. Merge `master` into `release/x.y`
 1. Create branch `release/x.y` in GitExtensionsDoc
 1. To pull latest translations from Transifex website run the following:
