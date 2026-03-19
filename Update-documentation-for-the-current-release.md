@@ -2,7 +2,7 @@ The following explains how to update the documentation for the **current** relea
 
 ## Verify Update Required
 
-Firstly, verify that the documentation update is still required i.e. that it has not already been fixed. The version of the documentation distributed with the Git Extensions download may be out of date. Please check the latest version of the documentation at the [Read the Docs](https://git-extensions-documentation.readthedocs.org/en/master/) website.
+Firstly, verify that the documentation update is still required i.e. that it has not already been fixed. The version of the documentation distributed with the Git Extensions download may be out of date. Please check the latest version of the documentation at the [Read the Docs](https://git-extensions-documentation.readthedocs.org/en/main/) website.
 
 Also, check any [open Issues](https://github.com/gitextensions/GitExtensionsDoc/issues) in the GitExtensionsDoc repository to see if it has already been raised.
 

@@ -8,7 +8,7 @@ The primary way to contribute to Git Extensions is by writing code, but if you'r
 * Helping our users - have a look at [open issues](https://github.com/gitextensions/gitextensions/issues) and provide more relevant details, known workarounds, exact reproduction steps, ...
 * Creating tutorials and integration guides
 * Help with UI and UX design
-* Improving our documentation (<https://git-extensions-documentation.readthedocs.io/en/latest/>)
+* Improving our documentation (<https://git-extensions-documentation.readthedocs.io/>)
 * [Improving and adding new translations](Translations)
 * Testing and quality assurance - have a look at [open pull requests](https://github.com/gitextensions/gitextensions/pulls) and write a code review. Or build it locally and verify that the proposed changes work as intended.
 * Promoting Git Extensions to others
