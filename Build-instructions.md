@@ -28,7 +28,9 @@
 
 | Git Extensions version  | Build tools  | .NET |
 |-------------------------------|-------------------------------------|--|
-| Current dev branch       | Visual Studio 2026, C# 13 featureset | [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| Current dev branch | Visual Studio 2026, C# 14 featureset | [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| Version 7.0- ([release/7.0](https://github.com/gitextensions/gitextensions/tree/release/7.0))    | Visual Studio 2026, C# 14 featureset | [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) |
+| Version 6.0- ([release/6.0](https://github.com/gitextensions/gitextensions/tree/release/6.0))    | Visual Studio 2022 (v17.12+), C# 13 featureset | [.NET 9.0 SDK](https://dotnet.microsoft.com/download/dotnet/9.0) |
 | Version 5.0- ([release/5.0](https://github.com/gitextensions/gitextensions/tree/release/5.0))    | Visual Studio 2022 (v17.8+), C# 12 featureset | [.NET 8.0 SDK](https://dotnet.microsoft.com/download/dotnet/8.0) |
 | Version 4.0- ([release/4.0](https://github.com/gitextensions/gitextensions/tree/release/4.0))    | Visual Studio 2022 (v17.2+), C# 10 featureset | [.NET 6.0 SDK](https://dotnet.microsoft.com/download/dotnet/6.0) |
 | Version 3.5- ([release/3.x](https://github.com/gitextensions/gitextensions/tree/release/3.5))    | Visual Studio 2019 (v16.8+), C# 9 featureset | .NET 4.7.2 Targeting Pack |
