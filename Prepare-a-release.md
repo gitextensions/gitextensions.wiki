@@ -48,7 +48,7 @@ should switch back to `GitHub` when GE is released.
     ```
 
 1. Do a high level review of the updated translations
-1. Review changes in `Setup\Product.wxs`
+1. Review changes in `Setup\Product.wxs` - particularly provide all needed `.gif` files
 1. Create documentation version on [Read the Docs](https://readthedocs.org/projects/git-extensions-documentation/) site. See [wiki](Update-documentation-for-the-next-release#manage-readthedocs)
 1. Update `src/app/GitUI/Resources/ChangeLog.md` with the local file generated using
 
