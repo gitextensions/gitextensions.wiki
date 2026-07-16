@@ -9,7 +9,6 @@ GitExtensions uses [semantic versioning](http://semver.org) for its releases. Th
 1. Merge all PR that ready for new version
 1. Create milestone for new version
 1. Assign bugs (especially all regressions), features to that milestone
-1. Update 3rd party tools (PuTTY remains - to be removed)
 1. Fix all issues in milestone or move them to milestone 'Next version' if necessary
 
 ## Preparing to release
